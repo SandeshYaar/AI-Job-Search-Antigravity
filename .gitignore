@@ -1,0 +1,30 @@
+# Dependencies & environments
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+
+# Personal job search data (never commit)
+job_search_tracker.csv
+job_scraper/seen_jobs.json
+documents/applications/*
+documents/cv/*
+documents/diplomas/*
+documents/linkedin/*
+documents/postings/*
+documents/projects/*
+documents/references/*
+!documents/README.md
+
+# Build / LaTeX / cache artifacts
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+dist/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,44 @@
+ai-job-search-antigravity
+=========================
+
+This plugin packages the upstream open-source project ai-job-search
+(https://github.com/ai-job-search-dev/ai-job-search) at commit
+51fd2300f0624f74175253841d83831b75ab53aa (changelog frozen at v1.7.4) for Google Antigravity.
+
+Upstream license: MIT (see LICENSE in this directory).
+Copyright (c) 2026 Mads Lorentzen and ai-job-search contributors.
+
+Upstream disclaimer preserved verbatim:
+  This project has NO affiliated cryptocurrency, token, or paid sponsorship
+  program. Anything claiming otherwise is unauthorized and should be treated
+  as a scam.
+
+Modifications for Google Antigravity:
+  1. Copied .claude/skills/job-application-assistant and .claude/skills/upskill
+     verbatim into skills/.
+  2. Copied .claude/skills/job-scraper verbatim into skills/scrape/ so the
+     directory name matches its upstream frontmatter "name: scrape" without
+     editing SKILL.md.
+  3. Converted the 13 .claude/commands/*.md files into native Antigravity
+     skills at skills/job-<name>/SKILL.md with YAML frontmatter (name,
+     description) and verbatim bodies plus a one-line $ARGUMENTS note.
+  4. Converted the 3 .claude/agents/*.md files into native Antigravity
+     subagents at agents/*.md with subagent: true, mainAgent: false, and
+     read/research-only native tools (read_file, run_command, manage_task,
+     search_web).
+  5. Added native plugin.json, an original square assets/logo.svg (replacing
+     the wide README banner and excluding assets/mascot/), CREDITS.md,
+     README.md, .gitignore, and cross-platform scripts/install.{mjs,ps1,sh}.
+  6. Omitted .claude/, .github/, tests/, uv.lock, and empty .gitkeep folders
+     from the plugin bundle to keep the install lean.
+  7. Bundled cover_letters/OpenFonts/ (Lato and Raleway) as shipped upstream
+     for cover.cls compatibility.
+
+--- GOOD-FAITH COMMUNITY NOTICE & CONTACT ---
+This free adaptation (AI-Job-Search-Antigravity) is shared solely to help people use
+ai-job-search-dev/ai-job-search (https://github.com/ai-job-search-dev/ai-job-search) inside Google Antigravity —
+never to harm, impersonate, or take credit away from the original creators.
+All original credit belongs to: Mads Lorentzen & contributors.
+For any issue, attribution correction, or removal request, contact:
+  29.sandesh.work@gmail.com
+--- END GOOD-FAITH NOTICE ---

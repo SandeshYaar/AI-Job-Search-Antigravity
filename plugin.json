@@ -1,0 +1,22 @@
+{
+  "name": "ai-job-search-antigravity",
+  "displayName": "AI Job Search for Antigravity",
+  "version": "1.7.4",
+  "description": "Free Antigravity port of ai-job-search-dev/ai-job-search (MIT, Mads Lorentzen & contributors): 16 job-search skills, 3 read-only subagents, LaTeX CV/cover-letter templates, and Python tooling.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Mads Lorentzen & ai-job-search contributors (Antigravity port)",
+    "url": "https://github.com/ai-job-search-dev/ai-job-search"
+  },
+  "homepage": "https://github.com/ai-job-search-dev/ai-job-search",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ai-job-search-dev/ai-job-search"
+  },
+  "suggestedPrompts": [
+    "Use /job-setup to onboard my candidate profile for job applications",
+    "Use /job-apply to evaluate a job posting and draft a tailored CV and cover letter",
+    "Use /scrape to find new job postings matching my profile",
+    "Use /upskill to find skill gaps across my tracked job postings"
+  ]
+}
